@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player : Music for Everyone </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" href="./assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="navbar">
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+            <div class="library navbar">
+                <div class="option">
+                    <div class="lib-option nav-option">
+                        <img src="./assets/library_icon.png" alt="icon of library">
+                        <a href="#">Your library</a>
+                    </div>
+
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="lib-boxes">
+                    <div class="box">
+                        <p class="box-1">Create your first playlist</p>
+                        <p class="box-2">It's easy we will help you</p>
+                        <button class="badges">Create playlist</button>
+                    </div>
+
+                    <div class="box box-option">
+                        <p class="box-1">let's find some new podcast to follow</p>
+                        <p class="box-2">we'll keep you updated on new epsiode</p>
+                        <button class="badges">Browser podcast</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-navbar">
+                <div class="sticky-nav-icons">
+                    <img src="./assets/backward_icon.png" alt="backward_icon">
+                    <img src="./assets/forward_icon.png" class="hide" alt="forward_icon">
+                </div>
+
+                <div class="sticky-nav-options">
+                    <button class="badges nav-item hide">Explore Premium</button>
+                    <button class="badges nav-item dark-badge"><i class="fa-regular fa-circle-down"
+                            style="margin-right: 0.5rem;"></i>Install</button>
+                    <i class="fa-regular fa-user nav-item"></i>
+                </div>
+            </div>
+
+
+            <h2>Recently played</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./assets/card1img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+            </div>
+
+            <h2>Trending now near you</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./assets/card2img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/card3img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/card4img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/card2img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/card4img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/card3img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+            </div>
+
+            <h2>Featured chart</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./assets/play_musicbar.png" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/player_icon1.png" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/player_icon2.png" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/player_icon4.png" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/player_icon5.png" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+            </div>
+
+            <h2>Global top song</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./assets/card5img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/card6img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily update of the most played track right..</p>
+                </div>
+
+            </div>
+
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+
+            <!-- <br><br><br><br><br><br><br><br><br><br> -->
+        </div>
+
+
+        <div class="music-player">
+
+            <div class="album">
+                <div class="album-container">
+                    <img src="./assets/card1img.jpeg">
+
+                    <div class="album-card">
+                        <p class="album-title" class="frontier">Top 50 - Global</p>
+                        <p class="album-info" class="nextier">Popular one's</p>
+                    </div>
+                    <i class="fa-sharp-duotone fa-solid fa-circle-plus"></i>
+                </div>
+            </div>
+            
+            <div class="Player">
+                <div class="player-control">
+                    <img src="./assets/player_icon1.png" class="player-control-icon">
+                    <img src="./assets/player_icon2.png" class="player-control-icon">
+                    <img src="./assets/play_musicbar.png" class="player-control-icon" style="opacity: 1; height: 2rem;">
+                    <img src="./assets/player_icon4.png" class="player-control-icon">
+                    <img src="./assets/player_icon5.png" class="player-control-icon">
+                </div>
+                <div class="playBack-bar">
+                    <span class="Curr_time">0:00</span>
+                    <input type="range" min="0" max="100" value="0" class="progress-control" step="1">
+                    <span class="End_time">3:33</span>
+
+                </div>
+            </div>
+            
+            <div class="controls">
+                <i class="fa-solid fa-music"></i>
+                <i class="fa-solid fa-box-archive"></i>
+                <i class="fa-mosaic fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-volume-low"></i>
+                <input type="range" min="0" max="100" class="progress-control bar" step="1">
+                <i class="fa-light fa-arrows-maximize"></i>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
